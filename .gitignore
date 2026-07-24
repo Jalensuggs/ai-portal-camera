@@ -8,3 +8,5 @@ test-results
 .cursor/
 vite.config.js
 vite.config.d.ts
+.vercel
+.env*
