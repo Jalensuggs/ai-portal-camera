@@ -1,5 +1,7 @@
 # AI Portal Camera
 
+**GitHub Pages 预览 →** https://jalensuggs.github.io/ai-portal-camera/
+
 AI Portal Camera 是一个纯浏览器实时手势滤镜。两只手的拇指和食指组成动态四边形，WebGL2 只在该区域内应用透视正确的实时特效。
 
 在线体验：<https://ai-portal-camera.vercel.app>

@@ -2,6 +2,8 @@ import { defineConfig } from 'vitest/config'
 import react from '@vitejs/plugin-react'
 
 export default defineConfig({
+  base: process.env.GITHUB_PAGES ? "/ai-portal-camera/" : "/",
+  
   plugins: [react()],
   assetsInclude: ['**/*.task'],
   test: {
